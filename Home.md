@@ -1,1 +1,1 @@
-Welcome to the desktop wiki!
+Welcome to the Wiki for Musicoin Wallet!!
